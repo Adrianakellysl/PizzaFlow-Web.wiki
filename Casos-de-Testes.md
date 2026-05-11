@@ -1,7 +1,7 @@
 # Especificação de Testes - PizzaFlow WEB (ISO/IEC 29119-3)
 
 ## 1. Introdução e Escopo
-Este documento detalha a Especificação de Testes do front-end do sistema **PizzaFlow WEB**, focando na interface de usuário (React) e sua integração com a API REST. O escopo abrange os módulos: Login, Dashboard (Kanban), Novo Pedido e Histórico. O objetivo é garantir alta qualidade, rastreabilidade e cobertura exaustiva dos comportamentos esperados pela aplicação cliente.
+Este documento detalha a Especificação de Testes do front-end do sistema **PizzaFlow WEB**, focando na interface de usuário (React) e sua integração com a API REST. O escopo abrange os módulos: Login, Dashboard (Kanban), Novo Pedido e Histórico. O objetivo é garantir alta qualidade, rastreabilidade e cobertura máxima dos comportamentos esperados pela aplicação cliente.
 
 ## 2. Pré-condições e Pós-condições Globais
 
