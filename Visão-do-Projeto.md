@@ -1,67 +1,86 @@
-# Documento de Visão do Projeto
+# Documento de Visão do Projeto  
+**Projeto:** PizzaFlow WEB  
 
-## 1. Objetivo
+---
 
-Este projeto tem como objetivo desenvolver uma aplicação completa (Front-end e Back-end) para gerenciamento de pedidos, com foco em
-qualidade de software (QA), validação de regras de negócio e testes automatizados.
+## 1. Visão Geral
 
-## 2. Descrição Geral
+O **PizzaFlow** é um sistema web de gerenciamento operacional para pizzarias de pequeno e médio porte.  
+A solução substitui comandas de papel por um quadro Kanban digital em tempo real, trazendo mais organização, rastreabilidade e eficiência ao fluxo de pedidos.
 
-A aplicação permite autenticação de usuários, visualização de pedidos em tempo real e gerenciamento de status dos pedidos.
+**Objetivo principal:**  
+Reduzir erros operacionais, melhorar a comunicação entre atendimento e cozinha, e diminuir o tempo de entrega.
 
-## 3. Problema Resolvido
+---
 
-Garantir que pedidos sejam processados corretamente, respeitando regras de negócio e mantendo consistência entre backend e frontend.
+## 2. Problema
 
-## 4. Público-Alvo
+Pizzarias enfrentam problemas recorrentes, principalmente em horários de pico:
 
--   Usuários operadores de pedidos
--   Equipes de QA
--   Desenvolvedores
+- Perda ou extravio de pedidos (comandas físicas)
+- Falta de visibilidade do status dos pedidos
+- Dificuldade em priorização e organização da produção
+- Respostas lentas ao cliente sobre andamento do pedido
+
+---
+
+## 3. Solução Proposta
+
+Desenvolver uma aplicação web baseada em **Kanban**, conectando:
+
+- Atendimento (entrada do pedido)
+- Cozinha (preparo)
+- Expedição (finalização)
+
+### O sistema deve garantir:
+- Interface simples e intuitiva (baixo tempo de treinamento)
+- Atualização em tempo real dos pedidos
+- Integridade e segurança dos dados via API REST
+
+---
+
+## 4. Personas (Usuários do Sistema)
+
+| Perfil | Descrição | Ações |
+|------|--------|------|
+| **Atendente** | Responsável por registrar pedidos | Criar pedidos e acompanhar status |
+| **Cozinha (Pizzaiolo)** | Responsável pelo preparo | Atualizar status dos pedidos |
+| **Gerente** | Supervisão geral | Consultar histórico e analisar operação |
+
+---
 
 ## 5. Funcionalidades Principais
 
--   Login com autenticação JWT
--   Dashboard com pedidos em tempo real
--   Criação de pedidos
--   Atualização de status (Recebido → Preparando → Pronto)
+- **Autenticação (JWT):** Controle de acesso seguro  
+- **Dashboard Kanban:** Visualização dos pedidos por status  
+- **Novo Pedido:** Criação rápida com cálculo automático  
+- **Histórico:** Consulta de pedidos finalizados ou cancelados  
+
+---
 
 ## 6. Regras de Negócio
 
--   Autenticação obrigatória
--   Pedido não pode ser criado sem itens
--   Fluxo de status deve seguir ordem definida
--   Mensagens da API devem ser refletidas no frontend
+- **RN-01:** O fluxo do pedido é unidirecional  
+  (`Recebido → Preparando → Pronto → Entregue`)
 
-## 7. Tecnologias Utilizadas
+- **RN-02:** Cancelamento permitido apenas em pedidos iniciais
 
-### Backend
+- **RN-03:** O backend é responsável pelos valores (fonte única da verdade)
 
--   Node.js
--   Express
--   Mocha
--   Chai
--   Supertest
+---
 
-### Frontend
+## 7. Critérios de Sucesso (KPIs)
 
--   React
--   Vitest
--   React Testing Library
+- Redução de 20% no tempo médio de entrega  
+- Menos de 1% de erros ou perda de pedidos  
+- Sistema estável durante horários de pico  
 
-## 8. Tipos de Testes
+---
 
--   Testes End-to-End (Backend)
--   Testes de Componente (Frontend)
+## 8. Roadmap (Evoluções Futuras)
 
-## 9. Diferenciais do Projeto
+- Melhorar responsividade (mobile/tablet)  
+- Adicionar filtros no histórico  
+- Melhorar feedback visual (loading, erros, sucesso)  
 
--   Foco em QA
--   Cobertura de regras de negócio
--   Integração entre testes e requisitos
-
-## 10. Possíveis Melhorias Futuras
-
--   Testes E2E no frontend
--   Integração contínua (CI/CD)
--   Banco de dados persistente
+---
