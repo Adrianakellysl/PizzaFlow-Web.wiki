@@ -45,8 +45,8 @@ Para aprovação:
 
 - **DoD-01 (Integração):**
   - Front-end trata corretamente respostas:
-    - 2xx (sucesso)
-    - 4xx / 5xx (erro)
+    - 200 (sucesso)
+    - 400 / 401 / 500 (erro)
 
 - **DoD-02 (Fidelidade de Mensagem):**
   - Mensagens devem ser **EXATAMENTE** as da API
@@ -70,7 +70,7 @@ Para aprovação:
 | ID | Tipo | Email | Senha | Uso |
 |---|---|---|---|---|
 | USR-001 | Admin | admin@pizzaria.com | 123456 | Login válido |
-| USR-002 | Rejeitado | bloqueado@pizzaflow.com | Senha123! | Teste 401 |
+| USR-002 | Bloqueado| bloqueado@pizzaflow.com | Senha123! | Teste 401 |
 
 ---
 
