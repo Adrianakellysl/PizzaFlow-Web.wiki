@@ -1,19 +1,19 @@
 ## Evidências dos Testes
 
 ### Vitest
-![Vitest](./docs/vitest.png)
+![Vitest](https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/vitest.png
 
 
 ### Cypress
 
 #### Login
-![Cypress](./docs/cypress-login.png)
+![Cypress](https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-login.png)
 
 #### Dashboard Kanban
-![Cypress](./docs/cypress-pedidos.png)
+![Cypress](https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-pedidos.png)
 
 #### Novo Pedido
-![Cypress](./docs/cypress-novoPedido.png)
+![Cypress](https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-novoPedido.png)
 
 #### Histórico
-![Cypress](./docs/cypress-historico.png)
+![Cypress](https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-historico.png)
