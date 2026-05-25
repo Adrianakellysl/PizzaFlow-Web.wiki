@@ -49,7 +49,7 @@
 ## 5. Histórico de Pedidos
 
 - **RN-12:** O histórico deve exibir apenas pedidos com status final:
-  - `Entregue`
+  - `Entregue` e `Cancelado`
 
 - **RN-13:** Os pedidos devem ser exibidos em **ordem decrescente de data** (mais recentes primeiro).
 
