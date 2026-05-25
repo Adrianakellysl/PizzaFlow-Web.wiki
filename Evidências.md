@@ -1,7 +1,7 @@
 ## Evidências dos Testes
 
 ### Vitest
-![Vitest](https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/vitest.png
+![Vitest](https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/vitest.png)
 
 
 ### Cypress
