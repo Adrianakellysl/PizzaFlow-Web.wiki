@@ -14,7 +14,7 @@
 <img width="800" height="500" alt="image" src="https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-pedidos.png">
 
 #### Novo Pedido
-<img width="800" height="500" alt="image" src="https://(https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-novoPedido.png">
+<img width="800" height="500" alt="image" src="https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-novoPedido.png">
 
 #### Histórico
 <img width="800" height="500" alt="image" src="https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-historico.png">
