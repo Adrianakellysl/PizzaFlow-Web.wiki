@@ -8,13 +8,13 @@
 ### Cypress
 
 #### Login
-![Cypress](https://raw.githubusercontent.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-login.png)
+<img width="800" height="500" alt="image" src="https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-login.png">
 
 #### Dashboard Kanban
-![Cypress](https://raw.githubusercontent.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-pedidos.png)
+<img width="800" height="500" alt="image" src="https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-pedidos.png">
 
 #### Novo Pedido
-![Cypress](https://raw.githubusercontent.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-novoPedido.png)
+<img width="800" height="500" alt="image" src="https://(https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-novoPedido.png">
 
 #### Histórico
-![Cypress](https://raw.githubusercontent.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-historico.png)
+<img width="800" height="500" alt="image" src="https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-historico.png">
