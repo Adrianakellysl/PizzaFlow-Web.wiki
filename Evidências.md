@@ -1,20 +1,44 @@
 ## Evidências dos Testes
 
 ### Vitest
-<img width="800" height="500" alt="image" src="https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/vitest.png">
-
+<p align="center">
+  <img 
+    src="https://raw.githubusercontent.com/Adrianakellysl/PizzaFlow-Web/main/docs/vitest.png" 
+    width="800"
+  />
+</p>
 
 
 ### Cypress
 
 #### Login
-<img width="800" height="500" alt="image" src="https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-login.png">
+<p align="center">
+  <img 
+    src="https://raw.githubusercontent.com/Adrianakellysl/PizzaFlow-Web/main/docs/cypress-login.png" 
+    width="800"
+  />
+</p>
 
 #### Dashboard Kanban
-<img width="800" height="500" alt="image" src="https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-pedidos.png">
+<p align="center">
+  <img 
+    src="https://raw.githubusercontent.com/Adrianakellysl/PizzaFlow-Web/main/docs/cypress-pedidos.png" 
+    width="800"
+  />
+</p>
 
 #### Novo Pedido
-<img width="800" height="500" alt="image" src="https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-novoPedido.png">
+<p align="center">
+  <img 
+    src="https://raw.githubusercontent.com/Adrianakellysl/PizzaFlow-Web/main/docs/cypress-novoPedido.png" 
+    width="800"
+  />
+</p>
 
 #### Histórico
-<img width="800" height="500" alt="image" src="https://github.com/Adrianakellysl/PizzaFlow-Web/blob/main/docs/cypress-historico.png">
+<p align="center">
+  <img 
+    src="https://raw.githubusercontent.com/Adrianakellysl/PizzaFlow-Web/main/docs/cypress-historico.png" 
+    width="800"
+  />
+</p>
